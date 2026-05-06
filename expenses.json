@@ -1,0 +1,24 @@
+[
+    {
+        "amount": 200.0,
+        "category": "Food",
+        "description": "Biryani in Bulu dhaba"
+    },
+    {
+        "amount": 40.0,
+        "category": "Food",
+        "description": "Banana"
+    },
+    {
+        "amount": 200.0,
+        "category": "Food",
+        "description": "Chicken Biryani",
+        "date": "2026-05-06 18:54:46"
+    },
+    {
+        "amount": 300.0,
+        "category": "Banana",
+        "description": "no",
+        "date": "2026-05-06 18:55:43"
+    }
+]
